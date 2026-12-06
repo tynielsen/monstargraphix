@@ -1,4 +1,4 @@
-# Monty the Monstarr Graphix Artist Portfolio Website.
+# Monstar Graphix – Portfolio Website For a Local, Experienced Artist.
 
 (Official domain name coming soon).
 
