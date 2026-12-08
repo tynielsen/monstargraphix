@@ -21,7 +21,6 @@ html {
 }
 
 body {
-  scroll-padding-top: -2rem;
   margin: 0;
   background: var(--gesso);
 }
@@ -72,8 +71,8 @@ a {
   z-index: 10;
 
   &:focus {
-  left: 8px;
-}
+    left: 8px;
+  }
 }
 
 .logo {
@@ -173,8 +172,8 @@ a {
   border-radius: 2px;
 
   &:hover {
-  background: var(--vermilion-hover);
-}
+    background: var(--vermilion-hover);
+  }
 }
 
 .btn-wide {
@@ -199,6 +198,11 @@ a {
   background: var(--stone);
   border-radius: 2px;
   position: relative;
+
+  img {
+    display: block;
+    width: 100%;
+  }
 }
 
 .fill {
@@ -283,12 +287,12 @@ a {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 24px;
-}
 
-.grid li {
-  list-style: none;
+  li {
+    list-style: none;
+  }
 }
 
 .card {
@@ -298,7 +302,7 @@ a {
 }
 
 .placeholder {
-  height: 360px;
+  /* height: 360px; */
   background: var(--stone);
   display: flex;
   align-items: center;
@@ -306,6 +310,12 @@ a {
   font-size: 13px;
   font-weight: 600;
   color: var(--ink);
+  position: relative;
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
 }
 
 .tag {
@@ -335,12 +345,12 @@ a {
   font-family: Fraunces, serif;
   font-weight: 400;
   font-size: 24px;
-}
 
-.card-title a:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--vermilion);
-  text-underline-offset: 4px;
+  a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--vermilion);
+    text-underline-offset: 4px;
+  }
 }
 
 .about {
